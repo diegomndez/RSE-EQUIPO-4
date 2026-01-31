@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RSE Constructivista – Actores Sociales</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background: #f5f7fa;
+      color: #333;
+    }
+    header {
+      background: #263238;
+      color: #fff;
+      padding: 40px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0 0 10px 0;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 30px 20px;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 25px;
+    }
+    .tab {
+      flex: 1;
+      min-width: 200px;
+      background: #eceff1;
+      padding: 15px;
+      text-align: center;
+      border-radius: 10px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    .tab.active {
+      background: #263238;
+      color: white;
+    }
+    .content {
+      display: none;
+      background: white;
+      border-radius: 14px;
+      padding: 25px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    }
+    .content.active {
+      display: block;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-top: 20px;
+    }
+    .box {
+      background: #e3f2fd;
+      padding: 20px;
+      border-radius: 12px;
+    }
+    .highlight {
+      background: #fff3e0;
+      border-left: 6px solid #fb8c00;
+      padding: 18px;
+      border-radius: 8px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>Responsabilidad Social Empresarial</h1>
+  <p>Enfoque Constructivista y Actores Sociales</p>
+</header>
+
+<div class="container">
+
+  <div class="tabs">
+    <div class="tab active" onclick="openTab(0)">Introducción</div>
+    <div class="tab" onclick="openTab(1)">Estrategias de los actores</div>
+    <div class="tab" onclick="openTab(2)">Grupos de interés</div>
+    <div class="tab" onclick="openTab(3)">Características</div>
+    <div class="tab" onclick="openTab(4)">Ejemplo y conclusión</div>
+  </div>
+
+  <div class="content active">
+    <h2>Introducción</h2>
+    <p>
+      La Responsabilidad Social Empresarial (RSE) es un concepto que puede entenderse de distintas formas según el contexto social. Desde el enfoque constructivista, la RSE no es algo fijo, sino que se construye con el tiempo a partir de la interacción constante entre las empresas y la sociedad.
+    </p>
+  </div>
+
+  <div class="content">
+    <h2>Estrategias de los actores sociales</h2>
+    <div class="grid">
+      <div class="box">Participación en foros y espacios de diálogo</div>
+      <div class="box">Creación de códigos de conducta</div>
+      <div class="box">Presión social y activismo</div>
+      <div class="box">Colaboración entre sectores</div>
+      <div class="box">Aprendizaje social y negociación</div>
+    </div>
+    <p style="margin-top:20px;">
+      Estas estrategias permiten que la definición de RSE se adapte a realidades sociales, culturales y económicas específicas, construyéndose de forma colectiva y dinámica.
+    </p>
+  </div>
+
+  <div class="content">
+    <h2>Formación de grupos de interés</h2>
+    <p>
+      Desde el enfoque constructivista, un grupo social se convierte en grupo de interés cuando logra construir una identidad colectiva y visibilizar sus demandas ante la empresa.
+    </p>
+    <div class="highlight">
+      La organización, la comunicación y la creación de narrativas permiten que estos grupos obtengan legitimidad y se conviertan en interlocutores clave dentro de la RSE.
+    </div>
+  </div>
+
+  <div class="content">
+    <h2>Características del enfoque constructivista</h2>
+    <div class="grid">
+      <div class="box">La RSE se construye socialmente</div>
+      <div class="box">Cambia según el contexto y el tiempo</div>
+      <div class="box">Depende del diálogo con la sociedad</div>
+      <div class="box">Involucra múltiples grupos de interés</div>
+      <div class="box">Busca legitimidad y aceptación social</div>
+    </div>
+  </div>
+
+  <div class="content">
+    <h2>Ejemplo práctico y conclusión</h2>
+    <p>
+      Una empresa internacional puede aplicar políticas de RSE distintas según el país en el que opere, priorizando temas como el medio ambiente, los derechos laborales o el desarrollo comunitario.
+    </p>
+    <div class="highlight">
+      El enfoque constructivista muestra que la RSE no es una obligación única, sino un proceso dinámico que se adapta a distintos entornos mediante la participación social.
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  Infografía web – RSE constructivista y actores sociales
+</footer>
+
+<script>
+  function openTab(index) {
+    const tabs = document.querySelectorAll('.tab');
+    const contents = document.querySelectorAll('.content');
+    tabs.forEach(t => t.classList.remove('active'));
+    contents.forEach(c => c.classList.remove('active'));
+    tabs[index].classList.add('active');
+    contents[index].classList.add('active');
+  }
+</script>
+
+</body>
+</html>
